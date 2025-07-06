@@ -24,7 +24,7 @@ Detailed step-by-step instructions for forking and deploying your Running Page 2
 ## Fork the Repository
 
 ### Step 1: Navigate to the Repository
-1. **Visit**: https://github.com/your-username/running2.0
+1. **Visit**: https://github.com/oiahoon/running2.0
 2. **Make sure you're signed in** to GitHub
 
 ### Step 2: Fork the Project
