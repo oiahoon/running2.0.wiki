@@ -95,7 +95,7 @@ const preloadAdjacentMaps = async (activities: Activity[], currentIndex: number)
 ### Cache Statistics API
 ```bash
 # Check cache performance
-curl https://your-domain.com/api/cache/stats
+curl https://run2.miaowu.org/api/cache/stats
 
 # Response
 {
@@ -246,10 +246,10 @@ performance.getEntriesByType('navigation')
 curl -I "https://cdn.jsdelivr.net/gh/oiahoon/running2.0@master/apps/web/public/maps/15002226211.png"
 
 # Check server-side files
-curl "https://your-domain.com/api/check-maps?activityId=15002226211"
+curl "https://run2.miaowu.org/api/check-maps?activityId=15002226211"
 
 # Monitor cache statistics
-curl "https://your-domain.com/api/cache/stats"
+curl "https://run2.miaowu.org/api/cache/stats"
 ```
 
 ## 🎯 Best Practices

@@ -23,7 +23,7 @@ This guide will help you:
 
 ### Step 1: Fork the Repository (2 minutes)
 
-1. **Go to the repository**: https://github.com/your-username/running2.0
+1. **Go to the repository**: https://github.com/oiahoon/running2.0
 2. **Click "Fork"** in the top-right corner
 3. **Choose your account** as the destination
 4. **Wait for the fork** to complete
@@ -89,7 +89,7 @@ This guide will help you:
    ```
    NEXT_PUBLIC_USER_NAME = "Your Name"
    NEXT_PUBLIC_GITHUB_USERNAME = "your-github-username"
-   NEXT_PUBLIC_USER_EMAIL = "your-email@example.com"
+   NEXT_PUBLIC_USER_EMAIL = "4296411@qq.com"
    ```
 
 ## 🎉 You're Done!
@@ -112,7 +112,7 @@ For map visualization, see the [Mapbox Setup Guide](Mapbox-Setup).
 
 - Check the [Common Issues](Common-Issues) page
 - Review [GitHub Actions logs](Debug-Guide#github-actions-logs)
-- Ask for help in [Discussions](https://github.com/your-username/running2.0/discussions)
+- Ask for help in [Discussions](https://github.com/oiahoon/running2.0/discussions)
 
 ## 🎯 Next Steps
 

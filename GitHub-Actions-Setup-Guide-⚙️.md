@@ -347,7 +347,7 @@ if: needs.sync-data.result == 'success'
 curl -O https://your-site.com/running_page_2.db
 
 # Clone repository
-git clone https://github.com/your-username/running2.0.git
+git clone https://github.com/oiahoon/running2.0.git
 ```
 
 ## 🎉 Success!

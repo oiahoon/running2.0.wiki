@@ -21,7 +21,7 @@ Configure these in your **Vercel Dashboard** → **Settings** → **Environment 
 ```env
 NEXT_PUBLIC_USER_NAME="Your Full Name"
 NEXT_PUBLIC_GITHUB_USERNAME="your-github-username"
-NEXT_PUBLIC_USER_EMAIL="your-email@example.com"
+NEXT_PUBLIC_USER_EMAIL="4296411@qq.com"
 ```
 
 ### What Each Variable Controls
@@ -46,7 +46,7 @@ NEXT_PUBLIC_USER_EMAIL="your-email@example.com"
 ```env
 NEXT_PUBLIC_USER_NAME="Sarah Johnson"
 NEXT_PUBLIC_GITHUB_USERNAME="sarahj-runner"
-NEXT_PUBLIC_USER_EMAIL="sarah@example.com"
+NEXT_PUBLIC_USER_EMAIL="4296411@qq.com"
 ```
 
 ## Custom Avatar
@@ -61,7 +61,7 @@ Your GitHub profile picture is used automatically.
 
 ### Option 2: Custom Avatar URL
 ```env
-NEXT_PUBLIC_USER_AVATAR="https://example.com/your-avatar.jpg"
+NEXT_PUBLIC_USER_AVATAR="https://run2.miaowu.org/your-avatar.jpg"
 ```
 
 **Requirements:**
@@ -399,7 +399,7 @@ Create `.env.local` for local testing:
 ```env
 NEXT_PUBLIC_USER_NAME="Test User"
 NEXT_PUBLIC_GITHUB_USERNAME="testuser"
-NEXT_PUBLIC_USER_EMAIL="test@example.com"
+NEXT_PUBLIC_USER_EMAIL="4296411@qq.com"
 ```
 
 ### Deploy Changes

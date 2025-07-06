@@ -44,7 +44,7 @@ Output Directory: .next
    ```
    NEXT_PUBLIC_USER_NAME = "Your Name"
    NEXT_PUBLIC_GITHUB_USERNAME = "username"
-   NEXT_PUBLIC_USER_EMAIL = "email@example.com"
+   NEXT_PUBLIC_USER_EMAIL = "4296411@qq.com"
    ```
 3. Redeploy the application
 
@@ -341,11 +341,11 @@ curl -I https://your-site.vercel.app/maps/12345.png
 ### Where to Get Help
 
 **GitHub Issues** (for bugs):
-- https://github.com/your-username/running2.0/issues
+- https://github.com/oiahoon/running2.0/issues
 - Include error messages, logs, and steps to reproduce
 
 **GitHub Discussions** (for questions):
-- https://github.com/your-username/running2.0/discussions
+- https://github.com/oiahoon/running2.0/discussions
 - Great for configuration help and general questions
 
 **Community Resources**:

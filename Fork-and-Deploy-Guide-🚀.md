@@ -83,7 +83,7 @@ Detailed step-by-step instructions for forking and deploying your Running Page 2
    ```
    NEXT_PUBLIC_USER_NAME = "Your Full Name"
    NEXT_PUBLIC_GITHUB_USERNAME = "your-github-username"
-   NEXT_PUBLIC_USER_EMAIL = "your-email@example.com"
+   NEXT_PUBLIC_USER_EMAIL = "4296411@qq.com"
    ```
 
 6. **Click "Deploy"**
@@ -177,4 +177,4 @@ Your Running Page 2.0 is now deployed and accessible to the world!
 
 ---
 
-**Need help?** Check our [Troubleshooting Guide](Common-Issues) or ask in [Discussions](https://github.com/your-username/running2.0/discussions).
+**Need help?** Check our [Troubleshooting Guide](Common-Issues) or ask in [Discussions](https://github.com/oiahoon/running2.0/discussions).
